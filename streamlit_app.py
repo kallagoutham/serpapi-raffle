@@ -24,9 +24,6 @@ with st.sidebar:
     st.markdown("---")
     st.header("Author")
     st.write(f"Demo author: **{AUTHOR_NAME}**")
-    st.markdown("---")
-    st.header("Raffle tips")
-    st.write("Include a repo link, setup steps, and screenshots or a hosted demo URL to earn bonus raffle entries.")
 
 query = st.text_input("Search query", value="Python web frameworks")
 cols = st.columns([3,1])
